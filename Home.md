@@ -1,0 +1,1 @@
+Welcome to the Colored Terminal Wiki! If you are confused by anything, read here, if you still have no idea how, file an issue. We are currently in beta, and there may be some issues. If you have any suggestions, file an issue and i'll get back to it as soon as I can. For commands and setup, read the setup page.
